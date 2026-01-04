@@ -1,0 +1,139 @@
+:root {
+  --primary-color: #e75480;   /* Rose Pink */
+  --secondary-color: #9b7ede; /* Soft Purple */
+}
+
+body {
+  padding-top: 70px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Override Bootstrap primary classes using your variables */
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: #d9436f; /* Optional slightly darker hover */
+  border-color: #d9436f;
+}
+
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+/* Secondary overrides */
+.btn-secondary {
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+}
+
+.btn-secondary:hover {
+  background-color: #8560c4; /* Slightly darker hover */
+  border-color: #8560c4;
+}
+
+.text-secondary {
+  color: var(--secondary-color) !important;
+}
+
+
+.bg-secondary {
+  background-color: var(--secondary-color) !important;
+}
+ /* Navbar toggler icon in primary color */
+.navbar-light .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='%23e75480' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Hover, focus, and active effect */
+.navbar-light .navbar-toggler:hover,
+.navbar-light .navbar-toggler:focus,
+.navbar-light .navbar-toggler:active {
+  border-color: var(--primary-color);  /* keep border pink */
+  background-color: transparent;       /* remove gray background */
+  box-shadow: none;                    /* remove default focus shadow */
+}
+
+/* Hover scale effect */
+.navbar-toggler {
+  transition: transform 0.3s ease;
+}
+
+.navbar-toggler:hover {
+  transform: scale(1.1);
+}
+
+/* Optional: Keep icon opacity consistent on hover */
+.navbar-light .navbar-toggler:hover .navbar-toggler-icon,
+.navbar-light .navbar-toggler:focus .navbar-toggler-icon,
+.navbar-light .navbar-toggler:active .navbar-toggler-icon {
+  opacity: 1;  /* prevent darkening on click/focus */
+}
+
+.bg-gradient {
+  background: linear-gradient(
+    135deg, 
+    rgba(231, 84, 128, 0.05),  /* more transparent pink */
+    rgba(155, 126, 222, 0.05)  /* more transparent purple */
+  );
+  overflow: hidden;
+  position: relative;
+}
+
+
+
+.shape {
+  pointer-events: none;
+}
+
+
+
+ /* Cards hover effect */
+#experience .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#experience .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(231, 84, 128, 0.25);
+}
+
+/* Icons use primary color */
+#experience .bi {
+  color: var(--primary-color);
+}
+
+/* Icons use primary color */
+.bi {
+  color: var(--primary-color);
+}
+
+/* Image hover effect */
+img {
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+/* Card hover effect */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(231, 84, 128, 0.25);
+}
+/* Footer styling */
+footer {
+  background-color: var(--primary-color);
+  color: #000;
+  padding: 20px 0;              }
